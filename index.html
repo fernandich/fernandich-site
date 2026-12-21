@@ -114,6 +114,11 @@ section.section{padding:100px 0}.section-kicker{display:flex;align-items:center;
 
 /* 8 Dec 2026 — upcoming album, preserving responsive catalog layout. */
 .melancholia{background:radial-gradient(circle at 0% 55%,#163f5a55,transparent 55%),linear-gradient(145deg,#1b2227,#151719);border-color:#7796a65c}.melancholia .featured-album-header h3{color:#f0c59f;font-size:clamp(30px,5vw,66px);overflow-wrap:anywhere}.release-desc{color:var(--muted);font-size:13px;line-height:1.6;margin:8px 0 14px}.melancholia .album-tag{background:#31536b}.melancholia .album-copy .actions{margin-top:16px}.melancholia .album-copy .btn{max-width:100%;text-align:center}.melancholia .album-list li{min-width:0;overflow-wrap:anywhere}
+.release-announcement{scroll-margin-top:85px;padding:clamp(24px,4vw,54px) 0}
+.release-announcement .upcoming-release{grid-template-columns:minmax(0,300px) minmax(0,1fr);margin:0}
+.announcement-cover{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.release-announcement .upcoming-copy p{line-height:1.55}
+@media(max-width:720px){.release-announcement .upcoming-release{grid-template-columns:minmax(0,1fr)}.announcement-cover{max-width:400px;justify-self:center}}
 </style>
 </head>
 <body>
@@ -129,6 +134,16 @@ section.section{padding:100px 0}.section-kicker{display:flex;align-items:center;
 <div class="wrap hero-layout"><div class="hero-left"><div class="hero-kicker">Музыкальный проект fernandich</div><h1 class="caps" id="hero-title">МУЗЫКА <span>БЕЗ ГРАНИЦ</span></h1><p class="hero-lead">От тяжёлого рока до тихих признаний. За каждым звуком — своя история.</p><div class="actions"><a class="btn hot" href="#listen">▶  Слушать музыку</a><a class="btn line" href="#releases">Релизы ↗</a></div></div>
 <div class="hero-right"><span class="hero-right-label">Вышел</span><h2 class="caps">НОВЫЙ <span>АЛЬБОМ</span></h2><p>«Меланхолия» — семь разных оттенков одного состояния.</p><div class="actions"><a class="btn line" href="#melancholia">Об альбоме ↗</a><a class="btn hot" href="https://band.link/pcRvS" target="_blank" rel="noopener noreferrer">Слушать альбом ↗</a></div></div></div><a aria-label="Листать вниз к дискографии" class="scroll-note" href="#releases">Листай вниз <span>↓</span></a></section>
 <div class="platform-strip"><div class="wrap platform-strip-inner"><span class="strip-title">Слушать на платформах</span><a href="https://music.yandex.ru/artist/26250384" rel="noopener noreferrer" target="_blank">Яндекс Музыка</a><a href="https://open.spotify.com/artist/1hEQShordNw8NmyR0YseYL" rel="noopener noreferrer" target="_blank">Spotify</a><a href="https://music.apple.com/to/artist/fernandich/6787779729" rel="noopener noreferrer" target="_blank">Apple Music</a><a href="https://vk.ru/mc.fernandich" rel="noopener noreferrer" target="_blank">VK</a><a href="https://www.deezer.com/ru/artist/401382001" rel="noopener noreferrer" target="_blank">Deezer</a><a href="https://zvuk.com/artist/214414468" rel="noopener noreferrer" target="_blank">Звук</a><a href="https://www.youtube.com/channel/UC9y-kjVO7cigO4FairGb6tw" rel="noopener noreferrer" target="_blank">YouTube</a></div></div>
+
+<section class="upcoming-section release-announcement" id="prosti" aria-labelledby="prosti-title">
+<div class="wrap"><article class="upcoming-release">
+<img class="announcement-cover" src="assets/single-prosti.webp" alt="Официальная обложка сингла «Прости»" width="760" height="760" loading="lazy"/>
+<div class="upcoming-copy"><span class="upcoming-eyebrow">Скоро · Новый сингл</span>
+<h3 id="prosti-title">Прости</h3>
+<p>Рок-баллада о прощании, когда любовь ещё жива, но остаться не получается.</p>
+<time class="upcoming-date" datetime="2026-12-25">25 декабря 2026</time>
+<a class="btn hot" href="https://band.link/eqFFW" rel="noopener noreferrer" target="_blank">Сделать пресейв ↗</a>
+</div></article></div></section>
 
 <section class="section releases" id="releases"><div class="wrap"><div class="section-head" id="upcoming"><div class="section-kicker">Дискография</div><h2 class="caps"><span class="accent">ИЗДАНО</span></h2><p>Альбомы и синглы fernandich, доступные на музыкальных площадках.</p></div>
 <article aria-labelledby="melancholia-title" class="featured-album melancholia" id="melancholia">
