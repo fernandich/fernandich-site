@@ -119,6 +119,19 @@ section.section{padding:100px 0}.section-kicker{display:flex;align-items:center;
 .announcement-cover{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 .release-announcement .upcoming-copy p{line-height:1.55}
 @media(max-width:720px){.release-announcement .upcoming-release{grid-template-columns:minmax(0,1fr)}.announcement-cover{max-width:400px;justify-self:center}}
+
+/* Optional audience analytics */
+.analytics-settings{background:none;border:0;color:var(--muted);padding:0;text-decoration:underline;text-underline-offset:3px;font-size:14px;text-align:left}
+.analytics-choice[hidden]{display:none!important}
+.analytics-choice{display:flex;align-items:center;justify-content:center;gap:12px 20px;flex-wrap:wrap;padding:12px max(18px,calc((100% - 1260px)/2));border-bottom:1px solid var(--line);background:#211b1a;color:var(--ink);font-size:13px;line-height:1.5}
+.analytics-choice h2{font:700 14px Arial,sans-serif;margin:0}
+.analytics-choice p{margin:0;color:var(--muted);flex:1 1 250px}
+.analytics-choice a{text-decoration:underline;text-underline-offset:3px}
+.analytics-actions{display:flex;gap:8px;flex-wrap:wrap}
+.analytics-actions button{border:1px solid #e0945799;background:#2a2320;color:var(--ink);padding:7px 11px;border-radius:5px;font-size:13px}
+.analytics-actions button:hover,.analytics-actions button:focus-visible{border-color:var(--orange);background:#3a2a22}
+.analytics-choice button:focus-visible,.analytics-settings:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+@media(max-width:600px){.analytics-choice{justify-content:flex-start;gap:8px}.analytics-actions{width:100%}.analytics-actions button{flex:1}}
 </style>
 </head>
 <body>
@@ -135,6 +148,7 @@ section.section{padding:100px 0}.section-kicker{display:flex;align-items:center;
 <div class="hero-right"><span class="hero-right-label">Вышел</span><h2 class="caps">НОВЫЙ <span>АЛЬБОМ</span></h2><p>«Меланхолия» — семь разных оттенков одного состояния.</p><div class="actions"><a class="btn line" href="#melancholia">Об альбоме ↗</a><a class="btn hot" href="https://band.link/pcRvS" target="_blank" rel="noopener noreferrer">Слушать альбом ↗</a></div></div></div><a aria-label="Листать вниз к дискографии" class="scroll-note" href="#releases">Листай вниз <span>↓</span></a></section>
 <div class="platform-strip"><div class="wrap platform-strip-inner"><span class="strip-title">Слушать на платформах</span><a href="https://music.yandex.ru/artist/26250384" rel="noopener noreferrer" target="_blank">Яндекс Музыка</a><a href="https://open.spotify.com/artist/1hEQShordNw8NmyR0YseYL" rel="noopener noreferrer" target="_blank">Spotify</a><a href="https://music.apple.com/to/artist/fernandich/6787779729" rel="noopener noreferrer" target="_blank">Apple Music</a><a href="https://vk.ru/mc.fernandich" rel="noopener noreferrer" target="_blank">VK</a><a href="https://www.deezer.com/ru/artist/401382001" rel="noopener noreferrer" target="_blank">Deezer</a><a href="https://zvuk.com/artist/214414468" rel="noopener noreferrer" target="_blank">Звук</a><a href="https://www.youtube.com/channel/UC9y-kjVO7cigO4FairGb6tw" rel="noopener noreferrer" target="_blank">YouTube</a></div></div>
 
+<aside class="analytics-choice" id="analytics-choice" aria-labelledby="analytics-heading" hidden><h2 id="analytics-heading">Статистика сайта</h2><p>Разрешить Яндекс Метрике учитывать посещения и переходы с помощью cookies? <a href="#analytics-info" id="analytics-details">Подробнее</a>.</p><div class="analytics-actions"><button type="button" id="analytics-yes">Разрешить</button><button type="button" id="analytics-no">Отказаться</button></div></aside>
 <section class="upcoming-section release-announcement" id="prosti" aria-labelledby="prosti-title">
 <div class="wrap"><article class="upcoming-release">
 <img class="announcement-cover" src="assets/single-prosti.webp" alt="Официальная обложка сингла «Прости»" width="760" height="760" loading="lazy"/>
@@ -169,10 +183,48 @@ section.section{padding:100px 0}.section-kicker{display:flex;align-items:center;
 </div></div></section>
 <section class="section about" id="about"><div class="wrap about-grid"><img alt="Образ проекта fernandich" loading="lazy" src="assets/portrait.webp"/><div><div class="section-kicker">О проекте</div><h2 class="caps">ЗВУЧАТЬ <span class="accent">ПО-СВОЕМУ</span></h2><p><strong>fernandich</strong> — музыкальный проект, в котором тяжёлый рок встречается с народными мотивами, а мощный вокал — с тихими историями о близости, памяти и пути.</p><p>Каждая песня открывает новую сторону. Жанры меняются, но главное остаётся неизменным — характер, эмоции и собственный звук.</p></div></div></section>
 <section class="listen" id="listen"><div class="wrap"><div class="section-kicker">Официальные страницы</div><h2 class="caps">ГДЕ <span class="accent">СЛУШАТЬ</span></h2><p>Выбирай удобный сервис. Наличие отдельных релизов может отличаться.</p><div class="all-platforms"><a href="https://open.spotify.com/artist/1hEQShordNw8NmyR0YseYL" rel="noopener noreferrer" target="_blank">Spotify ↗</a><a href="https://music.apple.com/to/artist/fernandich/6787779729" rel="noopener noreferrer" target="_blank">Apple Music ↗</a><a href="https://music.yandex.ru/artist/26250384" rel="noopener noreferrer" target="_blank">Яндекс Музыка ↗</a><a href="https://vk.ru/mc.fernandich" rel="noopener noreferrer" target="_blank">ВКонтакте ↗</a><a href="https://www.youtube.com/channel/UC9y-kjVO7cigO4FairGb6tw" rel="noopener noreferrer" target="_blank">YouTube ↗</a><a href="https://www.deezer.com/ru/artist/401382001" rel="noopener noreferrer" target="_blank">Deezer ↗</a><a href="https://zvuk.com/artist/214414468" rel="noopener noreferrer" target="_blank">Звук ↗</a></div></div></section>
-</main><footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#top">FERNANDICH<span>•</span></a><span>© 2026 fernandich · Музыка с другой стороны</span></div><div class="wrap legal-info"><h2>Юридическая информация</h2><p>Музыкальный проект: fernandich</p><p>Владелец: Вахтин Алексей Фернандович</p><p>Электронная почта для обращений: <a href="mailto:fernandich@ya.ru">fernandich@ya.ru</a></p><p>Россия, г. Санкт-Петербург</p></div></footer>
+</main><footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#top">FERNANDICH<span>•</span></a><span>© 2026 fernandich · Музыка с другой стороны</span></div><div class="wrap legal-info"><h2>Юридическая информация</h2><p>Музыкальный проект: fernandich</p><p>Владелец: Вахтин Алексей Фернандович</p><p>Электронная почта для обращений: <a href="mailto:fernandich@ya.ru">fernandich@ya.ru</a></p><p>Россия, г. Санкт-Петербург</p><p id="analytics-info">Аналитика посещений: с вашего согласия сайт использует Яндекс Метрику для подсчёта посещений, анализа источников переходов и переходов по внешним ссылкам. Метрика может использовать cookies, идентификаторы браузера, сведения об устройстве, IP-адрес и данные о действиях на сайте. Вебвизор, карта кликов и сбор данных электронной коммерции не используются. Подробнее: <a href="https://yandex.ru/legal/confidential/ru/" target="_blank" rel="noopener noreferrer">Политика конфиденциальности Яндекса</a>. Вы можете изменить или отозвать согласие в любое время.</p><p><button type="button" class="analytics-settings" id="analytics-settings" aria-controls="analytics-choice">Настройки аналитики и cookies</button></p></div></footer>
 <script>
 const menu=document.querySelector('.menu-toggle');const nav=document.getElementById('nav');
 menu.addEventListener('click',()=>{let open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'× Закрыть':'☰ Меню'});
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰ Меню'}));
+</script>
+
+
+<script>
+(function(){
+  const key='fernandich-analytics-choice-v1';
+  const panel=document.getElementById('analytics-choice');
+  let choice=null, started=false;
+  try{choice=localStorage.getItem(key)}catch(e){}
+  function start(){
+    if(started || choice!=='yes')return;
+    started=true;
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r)return;}
+      k=e.createElement(t);a=e.getElementsByTagName(t)[0];k.async=1;k.src=r;a.parentNode.insertBefore(k,a);
+    })(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=115266391','ym');
+    window.ym(115266391,'init',{ssr:true,webvisor:false,clickmap:false,ecommerce:false,disableYtm:true,referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});
+  }
+  function save(value){
+    const wasStarted=started;
+    choice=value;
+    try{localStorage.setItem(key,value)}catch(e){}
+    panel.hidden=true;
+    if(value==='yes')start();
+    else if(wasStarted){
+      window['disableYaCounter115266391']=true;
+      if(window.ym)window.ym(115266391,'destruct');
+      location.reload();
+    }
+  }
+  document.getElementById('analytics-yes').addEventListener('click',()=>save('yes'));
+  document.getElementById('analytics-no').addEventListener('click',()=>save('no'));
+  document.getElementById('analytics-settings').addEventListener('click',()=>{panel.hidden=false;panel.scrollIntoView({block:'nearest'});document.getElementById('analytics-yes').focus()});
+  document.getElementById('analytics-details').addEventListener('click',()=>{panel.hidden=true});
+  if(choice==='yes')start();else if(choice!=='no')panel.hidden=false;
+})();
 </script>
 </body></html>
